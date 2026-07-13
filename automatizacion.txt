@@ -1,0 +1,23 @@
+Semana 12 - Automatización con n8n / Telegram
+
+Descripción de la automatización simple para la plataforma "Petición en 3 Clics":
+
+Evento que activa la automatización:
+Cuando una nueva causa es registrada en la plataforma, o cuando una causa alcanza un número determinado de apoyos (por ejemplo, 50 apoyos), se activa un flujo automático en n8n.
+
+Qué mensaje se envía:
+El flujo de n8n envía un mensaje automático a un canal o chat de Telegram con un texto como:
+"Nueva causa creada en la plataforma: [título de la causa]"
+o
+"La causa [título de la causa] alcanzó 50 apoyos."
+
+Este mensaje permite que el equipo administrador o la comunidad estén informados en tiempo real sobre la actividad del sistema, sin necesidad de ingresar constantemente a la plataforma.
+
+Qué información no debe enviarse por seguridad:
+Por motivos de privacidad y protección de datos personales, el mensaje automático nunca debe incluir:
+- Números de cédula o documentos de identidad.
+- Números de teléfono.
+- Direcciones físicas o de correo electrónico.
+- Comentarios sensibles o datos personales de quienes apoyan la causa.
+
+Solo se debe compartir información general y no identificable, como el título de la causa y el número total de apoyos, siguiendo el principio de minimización de datos.

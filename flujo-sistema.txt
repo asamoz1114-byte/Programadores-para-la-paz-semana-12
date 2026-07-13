@@ -1,0 +1,16 @@
+Semana 12 - Flujo del sistema "Petición en 3 Clics"
+
+Este documento describe, en pasos simples, cómo funcionaría la plataforma comunitaria "Petición en 3 Clics", que permite a los ciudadanos registrar causas, recibir apoyos y generar una petición formal en formato PDF.
+
+Pasos del flujo:
+
+1. Un ciudadano ingresa a la plataforma y crea una nueva causa, indicando título, descripción y fecha.
+2. La causa queda registrada en la base de datos con un identificador único (id).
+3. Otros ciudadanos ingresan a la plataforma, revisan las causas disponibles y pueden apoyar la que deseen con un solo clic.
+4. Cada apoyo queda registrado en la base de datos, asociado a la causa correspondiente mediante el campo causa_id.
+5. El sistema cuenta automáticamente el número total de apoyos que ha recibido cada causa.
+6. Cuando la causa alcanza un número significativo de apoyos (o cuando el ciudadano lo solicita), el sistema genera un documento PDF con la petición formal, incluyendo el título, la descripción y el total de apoyos.
+7. El sistema envía una notificación automática (por ejemplo, mediante n8n o Telegram) informando que se generó una nueva petición o que una causa alcanzó cierto número de apoyos.
+8. El documento PDF queda disponible para que el ciudadano lo descargue o lo comparta con las autoridades competentes.
+
+Este flujo demuestra cómo se integran el backend, la base de datos, la generación de documentos y la automatización en una solución sencilla orientada a fortalecer la participación ciudadana.

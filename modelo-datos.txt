@@ -1,0 +1,26 @@
+Semana 12 - Modelo de datos "Petición en 3 Clics"
+
+A continuación se describe un modelo básico de datos compuesto por dos entidades: Causa y Apoyo.
+
+Entidad: Causa
+Campos:
+- id: identificador único de la causa.
+- titulo: nombre corto que resume el objetivo de la causa.
+- descripcion: texto que explica en detalle qué se busca lograr con la causa.
+- fecha: fecha en la que se creó la causa.
+
+Propósito de la entidad Causa:
+Esta entidad almacena la información principal de cada iniciativa ciudadana. Es el punto central del sistema, ya que a partir de una causa se generan los apoyos y, finalmente, el documento PDF de la petición.
+
+Entidad: Apoyo
+Campos:
+- id: identificador único del apoyo.
+- causa_id: identificador de la causa a la que pertenece el apoyo (relación con la entidad Causa).
+- nombre: nombre de la persona que apoya la causa.
+- fecha: fecha en la que se registró el apoyo.
+
+Propósito de la entidad Apoyo:
+Esta entidad registra cada vez que un ciudadano decide respaldar una causa. Permite contar cuántas personas apoyan cada iniciativa y sirve como evidencia del respaldo comunitario al momento de generar la petición formal.
+
+Relación entre entidades:
+Una Causa puede tener muchos Apoyos (relación uno a muchos), y cada Apoyo pertenece únicamente a una Causa, mediante el campo causa_id.
